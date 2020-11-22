@@ -66,3 +66,6 @@ Additional required configuration:
 
 Additional optional configuration:
 `flavors_pattern`: Regular expression to be used during flavor selection. This allows to select the desired virtual machine tier.
+
+
+osm vim-create --name azure --account_type azure --auth_url http://www.azure.com --tenant 044552ab-a16d-4e47-aad6-f2ba02073222 --user "f5514901-81da-47bd-9bfb-62a32345d14e" --password "yl~V0.19-23jooMjlG~CpVJN6mJ9uV-hPL" --description "Azure VIM" --config "{region_name: westeurope, resource_group: 'OpenSourceMANO', subscription_id: 'f0066f70-b071-4a24-9647-adb91c376c46', vnet_name: 'OpenSourceMANO-vnet', flavors_pattern: 'flavors_regex'}"
